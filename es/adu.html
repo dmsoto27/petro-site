@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADUs y conversiones de garage en Lancaster, Palmdale y Santa Clarita | Petro Remodeling Inc</title>
+<meta name="description" content="ADUs separados (detached), conversiones de garage y ADUs pegados a la casa (attached) en el Antelope Valley y Santa Clarita. Petro Remodeling Inc es un contractor con licencia en California (CSLB #1054586), basado en Lancaster. Le conseguimos los planos y le ayudamos con los permisos. Pida un estimado gratis.">
+<link rel="canonical" href="https://petro-design.com/es/adu.html">
+<link rel="alternate" hreflang="es" href="https://petro-design.com/es/adu.html">
+<link rel="alternate" hreflang="en" href="https://petro-design.com/adu.html">
+<link rel="alternate" hreflang="x-default" href="https://petro-design.com/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<style>
+/* page-specific additions; reuse site variables (same as remodeling.html) */
+.steps{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;position:relative}
+.steps li::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;margin-bottom:10px}
+.steps h3{margin:0 0 6px;font-size:1.05rem}
+.steps p{margin:0;color:var(--gray);font-size:.96rem}
+.note{max-width:820px;margin:32px auto 0;background:#fff;border:1px solid var(--line);border-left:5px solid var(--orange);border-radius:var(--radius);padding:18px 22px}
+.note p{margin:0}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.faq{max-width:820px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:0;margin-bottom:14px}
+.faq summary{cursor:pointer;font-weight:700;padding:18px 22px;list-style:none;position:relative;padding-right:48px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:22px;top:14px;font-size:1.5rem;color:var(--orange-d);font-weight:700}
+.faq details[open] summary::after{content:"-"}
+.faq details p{margin:0;padding:0 22px 18px;color:var(--gray)}
+.cta .cta-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.cta .btn-outline{background:transparent;border:2px solid #fff}
+.cta .btn-outline:hover{background:rgba(255,255,255,.15)}
+/* ADU hero with short form */
+.adu-hero .hero-grid{grid-template-columns:1.15fr 1fr;align-items:start}
+.adu-hero form.estimate{padding:22px;color:#eceef0}
+.adu-hero form.estimate h2{margin:0 0 4px;font-size:1.25rem}
+.adu-hero form.estimate .form-sub{margin:0 0 12px;color:var(--gray);font-size:.95rem}
+.adu-hero form.estimate textarea{display:none}
+.trust-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:8px}
+.trust-list li{padding-left:30px;position:relative}
+.trust-list li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.trust-list a{color:#fff}
+.hero .rating-line{margin-top:18px;color:#dde4ea}
+.programs .card p{color:var(--gray)}
+.programs .card a.more{font-weight:700}
+.programs .card ul{margin:8px 0 12px;padding-left:20px;color:var(--gray)}
+.area-cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.area-cols h3{margin-top:0}
+.small{font-size:.9rem;color:var(--gray)}
+@media (max-width:1020px){.steps{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.adu-hero .hero-grid{grid-template-columns:1fr}.why,.area-cols{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){.steps{grid-template-columns:1fr}}
+.price-grid{grid-template-columns:repeat(2,1fr)}
+.price-grid .price{font-family:'Oswald',sans-serif;font-size:1.5rem;font-weight:600;color:var(--navy);margin:0 0 2px}
+.price-grid .price-ex{margin:0 0 8px;color:var(--gray);font-size:.9rem;font-weight:600}
+.price-grid p{color:var(--gray)}
+@media (max-width:720px){.price-grid{grid-template-columns:1fr}}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery figure{margin:0;background:#1b1e23;border:1px solid #2c3138;border-radius:var(--radius);overflow:hidden}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.gallery figcaption{padding:10px 14px;font-size:.92rem;color:var(--gray)}
+@media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.gallery{grid-template-columns:1fr}}
+/* ADU quick-jump tabs (page-scoped) */
+.adu-tabs{position:sticky;top:var(--hdr-h,64px);z-index:40;background:#0d0f12;border-bottom:1px solid #23272d}
+.adu-tabs ul{list-style:none;margin:0 auto;padding:10px 16px;display:flex;gap:8px;justify-content:center;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;max-width:1200px}
+.adu-tabs ul::-webkit-scrollbar{display:none}
+.adu-tabs a{display:inline-block;white-space:nowrap;padding:8px 16px;border-radius:999px;border:1px solid #3a4048;background:#1b1e23;color:#eceef0;font-weight:600;font-size:.95rem;text-decoration:none;transition:background .15s,border-color .15s}
+.adu-tabs a:hover,.adu-tabs a:focus-visible{border-color:var(--orange);color:#fff;background:rgba(229,40,63,.14)}
+.adu-tabs a.tab-cta{background:var(--orange);border-color:var(--orange);color:#fff}
+.adu-tabs a.tab-cta:hover{background:var(--orange-d)}
+#main section[id],#estimate{scroll-margin-top:calc(var(--hdr-h,64px) + 70px)}
+@media (max-width:720px){.adu-tabs ul{justify-content:flex-start;padding:8px 12px;gap:6px}.adu-tabs a{padding:7px 13px;font-size:.9rem}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"GeneralContractor","name":"Petro Remodeling Inc","url":"https://petro-design.com/","telephone":"+1-661-554-9217","email":"petroremodels@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Lancaster","addressRegion":"CA","addressCountry":"US"},"areaServed":["Lancaster, CA","Palmdale, CA","Quartz Hill, CA","Rosamond, CA","California City, CA","Acton, CA","Littlerock, CA","Lake Los Angeles, CA","Santa Clarita, CA","Valencia, CA","Saugus, CA","Canyon Country, CA","Newhall, CA","Stevenson Ranch, CA","Castaic, CA"],"hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"California Contractors State License Board license #1054586"},"makesOffer":{"@type":"Offer","itemOffered":{"@type":"Service","name":"ADUs: ADUs separados (detached), conversiones de garage, ADUs pegados a la casa (attached) y junior ADUs, le conseguimos los planos y le ayudamos con los permisos"}}}
+</script>
+
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="site-header">
+  <nav class="container nav" aria-label="Principal">
+    <a class="brand" href="index.html"><img src="../images/pr-mark-light.svg" alt="Logotipo de Petro Remodeling Inc" width="46" height="40"><span>Petro Remodeling Inc<small>Construir · Remodelar · Restaurar</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menú</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html#services">Servicios</a></li>
+      <li><a href="restoration.html">Restauración</a></li>
+      <li><a href="remodeling.html">Remodelación</a></li>
+      <li><a href="index.html#area">Área de servicio</a></li>
+      <li><a href="index.html#reviews">Opiniones</a></li>
+      <li><a href="tel:+16615549217">(661) 554-9217</a></li>
+      <li><a class="btn btn-sm" href="contact.html">Estimado gratis</a></li>
+    </ul>
+  </nav>
+  <div class="lang-toggle" role="navigation" aria-label="Idioma">
+    <a href="../adu.html" lang="en" hreflang="en">English</a>
+    <span class="sep" aria-hidden="true">&middot;</span>
+    <a href="adu.html" lang="es" hreflang="es" aria-current="page">Español</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- El fondo del hero es la misma imagen decorativa de la página de inicio (images/hero-home.jpg). No es foto de un proyecto de Petro y no se presenta como tal. -->
+<nav class="adu-tabs" aria-label="Ir a una sección">
+  <ul>
+    <li><a href="#pricing">Precios</a></li>
+    <li><a href="#projects">Proyectos</a></li>
+    <li><a href="#how-it-works">Cómo funciona</a></li>
+    <li><a href="#faq">Preguntas</a></li>
+    <li><a href="#estimate" class="tab-cta">Estimado gratis</a></li>
+  </ul>
+</nav>
+
+<section class="hero adu-hero" style="--hero-img:url('../images/hero-home.jpg')">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">ADUs · Antelope Valley y Santa Clarita</span>
+      <h1>ADUs y conversiones de garage en el Antelope Valley.</h1>
+      <p class="lead">ADUs separados (detached), conversiones de garage y ADUs pegados a la casa (attached) en Lancaster, Palmdale, el resto del Antelope Valley y Santa Clarita. Un contractor local, con licencia, desde su estimado gratis hasta la inspección final.</p>
+      <div class="hero-actions">
+        <a class="btn" href="tel:+16615549217">Llamar (661) 554-9217</a>
+        <a class="btn btn-outline" href="#estimate">Pida un estimado gratis</a>
+      </div>
+      <ul class="trust-list">
+        <li>Contractor con licencia en California · <a href="https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx" target="_blank" rel="noopener">CSLB #1054586</a> (verifíquelo en el sitio de CSLB)</li>
+        <li>Estamos en Lancaster, CA</li>
+        <li>Le conseguimos los planos y le ayudamos con los permisos</li>
+      </ul>
+      <p class="rating-line"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>4.9 en Google</strong> con 13 opiniones · también en Yelp</p>
+    </div>
+    <form id="estimate" class="estimate" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="a0134f70-4635-494c-9b66-882a6c5de615">
+      <input type="hidden" name="subject" value="New ADU Estimate Request (Español) - petro-design.com/adu">
+      <input type="hidden" name="from_name" value="petro-design.com">
+      <input type="hidden" name="redirect" value="https://petro-design.com/es/thanks.html">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <h2>Pida un estimado gratis de ADU</h2>
+      <p class="form-sub">Toma como un minuto. Nosotros le llamamos.</p>
+      <p class="es-note" lang="es">Se habla español. Llámenos cuando guste.</p>
+      <div class="row">
+        <div class="field"><label for="name">Nombre</label><input type="text" id="name" name="name" autocomplete="name"></div>
+        <div class="field"><label for="phone">Teléfono <span class="req">*</span></label><input type="tel" id="phone" name="phone" required autocomplete="tel"></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email"></div>
+        <div class="field"><label for="address">Ciudad / ZIP</label><input type="text" id="address" name="address_city" autocomplete="postal-code"></div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="project">Tipo de proyecto</label>
+          <select id="project" name="project_type">
+            <option value="">Escoja uno</option>
+            <option value="Garage conversion ADU">Conversión de garage a ADU</option>
+            <option value="Detached ADU">ADU detached</option>
+            <option value="Attached ADU">ADU attached</option>
+            <option value="Junior ADU (JADU)">Junior ADU (JADU)</option>
+            <option value="Not sure yet">Todavía no sé</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="project-timeline">¿Para cuándo lo quiere?</label>
+          <select id="project-timeline" name="timeline">
+            <option value="">Escoja una opción</option>
+            <option value="As soon as possible">Lo más pronto posible</option>
+            <option value="In 1-3 months">En 1 a 3 meses</option>
+            <option value="In 3-6 months">En 3 a 6 meses</option>
+            <option value="6+ months / just researching">En 6 meses o más, o solo estoy investigando</option>
+          </select>
+        </div>
+      </div>
+      <div class="consent">
+        <input type="checkbox" id="sms_consent" name="sms_consent" value="Yes - consented to SMS">
+        <label for="sms_consent">Si marca esta casilla, acepta recibir SMS de Petro Remodeling Inc sobre sus citas, estimados y actualizaciones del proyecto. Conteste STOP para cancelar. Conteste HELP para ayuda. Pueden aplicarse cargos por mensajes y datos. La frecuencia de los mensajes puede variar. Vea nuestra <a href="https://petro-design.com/privacy.html">Política de privacidad (en inglés)</a> y nuestros <a href="https://petro-design.com/terms.html">Términos de servicio (en inglés)</a>.</label>
+      </div>
+      <button type="submit" class="btn">Pedir mi estimado gratis</button>
+      <p class="form-legal">El consentimiento de SMS es opcional. No se necesita para pedir un estimado. Vea nuestra <a href="../privacy.html">Política de privacidad (en inglés)</a> y nuestros <a href="../terms.html">Términos de servicio (en inglés)</a>.</p>
+    </form>
+  </div>
+</section>
+
+<section id="adu-types">
+  <div class="container">
+    <div class="section-head">
+      <h2>Los ADUs que construimos</h2>
+      <p>En cada ADU que construimos, le conseguimos los planos y le ayudamos con los permisos.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><h3>ADUs detached</h3><p>Una casa nueva y separada en el backyard, con su propia entrada, cocina y baño. Para familia, visitas o para rentar.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6v10H3z"/><path d="M6 20v-7h12v7"/><path d="M6 16h12"/></svg></div><h3>Conversiones de garage</h3><p>Convertimos un garage attached o detached en un espacio legal, con permiso, usando la estructura que ya tiene.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h20"/><path d="M4 20V9l8-6 8 6v11"/><path d="M12 20V9"/></svg></div><h3>ADUs attached y guest houses</h3><p>Una expansión que comparte pared con su casa, o un junior ADU (JADU) adentro de su casa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>Proyectos recientes de ADU</h2>
+      <p>Fotos reales de nuestros propios trabajos de ADU, desde cocinas terminadas hasta los cimientos (foundation) y el framing.</p>
+    </div>
+    <div class="gallery">
+      <figure><img src="../images/adu/adu-finished-kitchen-island.jpg" alt="Cocina terminada de un ADU de Petro Remodeling, con gabinetes shaker blancos, una isla de quartz y electrodomésticos de acero inoxidable" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Cocina terminada con isla</figcaption></figure>
+      <figure><img src="../images/adu/adu-finished-kitchen-quartz-backsplash.jpg" alt="Cocina terminada de un ADU de Petro Remodeling, con gabinetes blancos, backsplash de quartz, estufa de gas y horno" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Backsplash de quartz y estufa de gas</figcaption></figure>
+      <figure><img src="../images/adu/adu-finished-open-kitchen-living-beam.jpg" alt="Cocina y sala abiertas en un ADU terminado de Petro Remodeling, con una viga de madera y una isla grande" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Cocina y sala abiertas, con viga de madera</figcaption></figure>
+      <figure><img src="../images/adu/adu-finished-shaker-kitchen-white-range.jpg" alt="Cocina terminada de un ADU de Petro Remodeling, con gabinetes shaker blancos, herrajes negros y estufa blanca" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Cocina shaker blanca</figcaption></figure>
+      <figure><img src="../images/adu/adu-finished-living-area.jpg" alt="Sala de un ADU terminado de Petro Remodeling, con piso que parece madera y un abanico" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Sala con piso que parece madera</figcaption></figure>
+      <figure><img src="../images/adu/adu-exterior-sheathing-front.jpg" alt="ADU en construcción de Petro Remodeling: exterior con sheathing y porche cubierto" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Exterior con sheathing y porche cubierto</figcaption></figure>
+      <figure><img src="../images/adu/adu-aerial-roof-framing.jpg" alt="Vista aérea de un ADU en construcción de Petro Remodeling, con el techo ya con shingles" width="1440" height="801" loading="lazy" decoding="async"><figcaption>Techo con shingles y ventanas instaladas</figcaption></figure>
+      <figure><img src="../images/adu/adu-exterior-sheathing-side.jpg" alt="Vista de lado de un ADU con sheathing, en construcción de Petro Remodeling en el Antelope Valley" width="1440" height="1227" loading="lazy" decoding="async"><figcaption>Sheathing del exterior</figcaption></figure>
+      <figure><img src="../images/adu/adu-foundation-forms-rebar.jpg" alt="Formas y rebar de los cimientos de un ADU de Petro Remodeling" width="1280" height="960" loading="lazy" decoding="async"><figcaption>Cimientos: formas y rebar</figcaption></figure>
+      <figure><img src="../images/adu/adu-foundation-slab-poured.jpg" alt="Losa de concreto recién vaciada para un ADU de Petro Remodeling" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Cimientos: losa vaciada</figcaption></figure>
+      <figure><img src="../images/adu/adu-wall-framing.jpg" alt="Framing de paredes de un ADU de Petro Remodeling" width="1440" height="1080" loading="lazy" decoding="async"><figcaption>Framing de paredes</figcaption></figure>
+      <figure><img src="../images/adu/adu-roof-trusses-interior.jpg" alt="Trusses del techo y framing adentro de un ADU en construcción de Petro Remodeling" width="1280" height="960" loading="lazy" decoding="async"><figcaption>Trusses del techo, desde adentro</figcaption></figure>
+      <figure><img src="../images/adu/adu-garage-interior-framing.jpg" alt="Framing de paredes nuevas adentro de una estructura existente, de Petro Remodeling" width="1075" height="1120" loading="lazy" decoding="async"><figcaption>Framing interior</figcaption></figure>
+      <figure><img src="../images/adu/adu-interior-drywall-minisplit.jpg" alt="Interior de un ADU con drywall y un mini-split, de Petro Remodeling" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>Drywall y mini-split ya instalados</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="how-it-works">
+  <div class="container">
+    <div class="section-head">
+      <h2>Cómo funciona su proyecto de ADU</h2>
+      <p>Un solo equipo, desde la primera llamada hasta el día que se muda.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Estimado gratis</h3><p>Llámenos o mande la forma. Platicamos de su propiedad, lo que quiere construir y su presupuesto.</p></li>
+      <li><h3>Visita a su propiedad</h3><p>Vemos su lote, el garage, las conexiones de agua, luz, gas y drenaje, y el acceso, para confirmar qué se puede construir y cómo.</p></li>
+      <li><h3>Planos y permisos</h3><p>Le conseguimos los planos y los entregamos a su ciudad o al Condado de Los Angeles para los permisos.</p></li>
+      <li><h3>Construimos</h3><p>Construimos su ADU como dice su estimado escrito, y lo mantenemos informado durante todo el proceso.</p></li>
+      <li><h3>Inspección final y mudanza</h3><p>El inspector de la ciudad da su aprobación, revisamos el ADU terminado con usted, y ya se puede usar.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="programs" class="section-alt programs">
+  <div class="container">
+    <div class="section-head">
+      <h2>Planos de ADU preaprobados y programas locales</h2>
+      <p>Las ciudades y el Condado ofrecen planos de ADU ya hechos, que pueden ahorrar tiempo de diseño. Podemos construir con esos planos, o le conseguimos un diseño a la medida.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Ciudad de Lancaster</h3>
+        <p>Planos de ADU preaprobados, diseñados por RRM Design Group, que se compran en el portal de permisos de la Ciudad. Hay cinco diseños, entre ellos:</p>
+        <ul><li>Poppy: 1 recámara / 1 baño, 350 sq ft</li><li>Juniper: 1 recámara / 1 baño, 602 sq ft</li><li>Goldenbrush: 2 recámaras / 2 baños, 799 sq ft</li><li>Primrose: 2 recámaras / 2 baños, 840 sq ft</li><li>Sunflower</li></ul>
+        <p>Aun así se necesita un site plan para su lote.</p>
+        <a class="more" href="https://www.cityoflancasterca.org/our-city/departments-services/housing/pre-approved-adu-plans" target="_blank" rel="noopener">Planos de ADU preaprobados de Lancaster</a>
+      </div>
+      <div class="card">
+        <h3>Préstamo de asistencia para ADU de Lancaster</h3>
+        <p>La Ciudad ofrece un préstamo de hasta $10,000, sin intereses, para costos iniciales del ADU. Se paga después, y se puede perdonar en cinco años si se cumplen las reglas del programa. Eso incluye que el dueño viva en la propiedad y rente el ADU a una familia de bajos ingresos. La solicitud pide un estimado preliminar firmado por un contractor con licencia. Nosotros se lo podemos dar.</p>
+        <a class="more" href="https://www.cityoflancasterca.org/our-city/departments-services/housing/adu-assistance-loan-program" target="_blank" rel="noopener">Préstamo de asistencia para ADU de Lancaster</a>
+      </div>
+      <div class="card">
+        <h3>Ciudad de Palmdale</h3>
+        <p>Planos de concepto de ADU, gratis, en estilo Craftsman y estilo español:</p>
+        <ul><li>Plan 1: 608 sq ft</li><li>Plan 2: 749 sq ft</li><li>Plan 3: como de 1,000 a 1,106 sq ft</li></ul>
+        <p>Estos son planos de concepto. Todavía se necesitan los planos de construcción, los cálculos estructurales y los de energía Title 24. Se los podemos conseguir.</p>
+        <a class="more" href="https://www.cityofpalmdaleca.gov/1351/Standard-ADU-Plans" target="_blank" rel="noopener">Planos estándar de ADU de Palmdale</a>
+      </div>
+      <div class="card">
+        <h3>Condado de Los Angeles (áreas no incorporadas)</h3>
+        <p>Para comunidades no incorporadas como Acton, Lake Los Angeles, Littlerock, Quartz Hill, Stevenson Ranch y Castaic, LA County Public Works ofrece planos de ADU preaprobados, gratis:</p>
+        <ul><li>Plan A: 1,200 sq ft, 3 recámaras / 1 baño</li><li>Plan B: 1,200 sq ft, 2 recámaras / 1 baño</li><li>Plan C: 800 sq ft, 1 recámara / 1 baño</li></ul>
+        <p>Aun así se necesita un plot plan de su lote.</p>
+        <a class="more" href="https://dpw.lacounty.gov/building-and-safety/adu/pre-approved" target="_blank" rel="noopener">Planos de ADU preaprobados del Condado</a>
+      </div>
+      <div class="card">
+        <h3>Ciudad de Santa Clarita</h3>
+        <p>Santa Clarita tiene sus propias reglas de ADU. Según el handout de la Ciudad, un ADU detached nuevo puede ser de hasta 800 sq ft, con setbacks de 4 pies a los lados y atrás, y un límite de altura de 16 pies. Los junior ADUs pueden ser de hasta 500 sq ft, y no se pide estacionamiento.</p>
+        <a class="more" href="https://santaclarita.gov/planning/wp-content/uploads/sites/10/2026/03/FINAL-ADU-Handout.pdf" target="_blank" rel="noopener">Handout de ADU de Santa Clarita (PDF)</a>
+      </div>
+      <div class="card">
+        <h3>¿No está seguro de cuáles le aplican?</h3>
+        <p>Depende de si su casa está dentro de una ciudad o en un área no incorporada del Condado de Los Angeles o del Condado de Kern. Cuando hablemos, díganos su dirección y le decimos qué reglas y planos aplican.</p>
+        <a class="more" href="#estimate">Pida un estimado gratis</a>
+      </div>
+    </div>
+    <div class="note"><p>Estos detalles salen de los sitios de cada agencia y pueden cambiar. Revise las páginas ligadas para ver los términos actuales.</p></div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="container">
+    <div class="section-head">
+      <h2>Rangos típicos de precio de un ADU</h2>
+      <p>Estos son rangos típicos del Antelope Valley y Santa Clarita, no una cotización. Cada lote es diferente. Pida su estimado gratis para el precio exacto.</p>
+    </div>
+    <div class="grid price-grid">
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6v10H3z"/><path d="M6 20v-7h12v7"/><path d="M6 16h12"/></svg></div><h3>Conversión de garage</h3><p class="price">Rango: $80k a $130k</p><p class="price-ex">Ejemplo: 400 sq ft</p><p>Una conversión básica, usando la losa y las paredes que ya tiene, a menudo empieza como en $80k. Si se agrega cocina, baño, conexión de drenaje y un panel nuevo, puede llegar a $120k o más.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><h3>ADU detached</h3><p class="price">Rango: $190k a $280k</p><p class="price-ex">Ejemplo: 750 sq ft</p><p>Las unidades más grandes, de 900 a 1,200 sq ft, pueden llegar como a $350k.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h20"/><path d="M4 20V9l8-6 8 6v11"/><path d="M12 20V9"/></svg></div><h3>ADU attached / guest house</h3><p class="price">Parecido al detached</p><p>A menudo sale un poco menos, porque comparte pared y es más fácil conectar los utilities.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h7M9 17h7"/></svg></div><h3>Planos, ingeniería y permisos</h3><p class="price">Rango: $10k a $30k</p></div>
+    </div>
+    <div class="note"><p>El trabajo de utilities (por ejemplo un servicio o upgrade de panel de Edison, o las líneas de agua y drenaje) cambia según el lote y puede subir el costo. Las cuotas de impacto de la ciudad (city impact fees) no se cobran en ADUs de menos de 750 sq ft, y las cuotas escolares (school fees) no aplican en ADUs de menos de 500 sq ft.</p></div>
+    <p class="reviews-more"><a class="btn" href="#estimate">Pida su estimado gratis</a></p>
+  </div>
+</section>
+
+<section id="timeline" class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>Tiempo típico de un ADU</h2>
+      <p>Un ADU se hace en dos etapas: planos y permisos, y luego la construcción.</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card"><h3>1. Planos</h3><p>Los planos preaprobados o estándar pueden acortar esta parte. Unos planos a la medida tardan más.</p></div>
+      <div class="card"><h3>2. Permisos</h3><p>El tiempo de revisión cambia según la ciudad. Por ejemplo, la Ciudad de Lancaster dice que la primera revisión suele tardar de 2 a 3 semanas, y cada revisión siguiente de 1 a 2 semanas.</p></div>
+      <div class="card"><h3>3. Construcción</h3><p>Depende del tamaño y del tipo de ADU. Las conversiones de garage casi siempre son más rápidas que un ADU detached nuevo. Le explicamos los tiempos del proyecto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <h2>Lo que dicen nuestros clientes</h2>
+      <p class="rating-line"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>4.9 en Google</strong> con 13 opiniones · también en Yelp</p>
+    </div>
+    <p class="review-note">Las opiniones se muestran en el idioma original.</p>
+    <div class="reviews">
+      <blockquote class="review"><p>&ldquo;I&rsquo;m super happy with David &hellip; I give him all my projects. Such as ADUs and new projects. He&rsquo;s the most reliable guy.&rdquo;</p><cite>Shawn J., Google</cite></blockquote>
+    </div>
+    <p class="reviews-more"><a href="https://maps.google.com/?cid=1548032809672535846" target="_blank" rel="noopener">Leer nuestras opiniones de Google</a></p>
+  </div>
+</section>
+
+<section id="area" class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>Área de servicio para ADUs</h2>
+      <p>Estamos en Lancaster, CA, y servimos el Antelope Valley y Santa Clarita.</p>
+    </div>
+    <div class="area-cols">
+      <div>
+        <h3>Antelope Valley</h3>
+        <ul class="chips">
+          <li>Lancaster</li><li>Palmdale</li><li>Quartz Hill</li><li>Rosamond</li><li>California City</li><li>Acton</li><li>Littlerock</li><li>Lake Los Angeles</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Santa Clarita Valley</h3>
+        <ul class="chips">
+          <li>Santa Clarita</li><li>Valencia</li><li>Saugus</li><li>Canyon Country</li><li>Newhall</li><li>Stevenson Ranch</li><li>Castaic</li>
+        </ul>
+        <p class="small">Valencia, Saugus, Canyon Country y Newhall están en la Ciudad de Santa Clarita y siguen las reglas de ADU de la Ciudad. Stevenson Ranch y Castaic son áreas no incorporadas del Condado de Los Angeles. Rosamond y California City están en el Condado de Kern.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <h2>Preguntas frecuentes de ADU</h2>
+      <p>Preguntas comunes de dueños de casa que están pensando en un ADU.</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>¿Necesito permiso para un ADU o una conversión de garage?</summary>
+        <p>Sí. Un ADU legal, incluyendo una conversión de garage, necesita un permiso de construcción (building permit). Le conseguimos los planos y le ayudamos con los permisos. En la Ciudad de Lancaster, los ADUs no necesitan aprobación del departamento de Planning y van directo a permisos.</p>
+      </details>
+      <details>
+        <summary>¿De qué tamaño puede ser mi ADU?</summary>
+        <p>Depende de su lote y de dónde vive. Por ejemplo, Santa Clarita permite ADUs detached nuevos de hasta 800 sq ft. Los planos preaprobados de Lancaster van de 350 a 840 sq ft, y los del Condado de Los Angeles para áreas no incorporadas son de 800 y 1,200 sq ft. Los junior ADUs tienen un límite de 500 sq ft. Nosotros confirmamos qué cabe en su propiedad.</p>
+      </details>
+      <details>
+        <summary>¿Puedo rentar mi ADU?</summary>
+        <p>En la mayoría de los casos, sí. Por ejemplo, Santa Clarita permite rentar el ADU aparte de la casa principal (por 30 días o más), pero no venderlo aparte. Si usa el préstamo de asistencia para ADU de Lancaster, el programa pide rentar el ADU a una familia de bajos ingresos. Las reglas cambian según la ciudad, y las revisamos con usted.</p>
+      </details>
+      <details>
+        <summary>¿Y las conexiones de agua, drenaje, luz y gas, o la fosa séptica?</summary>
+        <p>El agua, el drenaje o la fosa séptica, la electricidad y el gas forman parte del plan de cada ADU. En la visita vemos lo que ya tiene, su panel eléctrico y, si hay fosa séptica, lo que piden las agencias. Eso puede cambiar el costo, y lo incluimos en su estimado.</p>
+      </details>
+      <details>
+        <summary>¿Hay city impact fees o school fees?</summary>
+        <p>Las cuotas de impacto de la ciudad (city impact fees) no se cobran en ADUs de menos de 750 sq ft. En ADUs más grandes se paga una cantidad menor, en proporción. Las cuotas escolares (school fees) no aplican en ADUs de menos de 500 sq ft. Todavía aplican las cuotas de permiso, plan check y conexión de servicios. Incluimos las cuotas esperadas en su estimado.</p>
+      </details>
+      <details>
+        <summary>¿Dan estimados gratis?</summary>
+        <p>Sí. Llámenos al <a href="tel:+16615549217">(661) 554-9217</a> o use la <a href="#estimate">forma de arriba</a> en esta página, cuéntenos de su proyecto, y le contestamos para hacer un estimado gratis.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>¿Listo para agregar un ADU a su propiedad?</h2>
+    <p>Cuéntenos qué tiene en mente. Le hacemos un estimado gratis.</p>
+    <div class="cta-actions">
+      <a class="btn" href="#estimate">Pida un estimado gratis</a>
+      <a class="btn btn-outline" href="tel:+16615549217">Llamar (661) 554-9217</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo" src="../images/pr-mark-light.svg" alt="Logotipo de Petro Remodeling Inc" width="62" height="54">
+        <h4>Petro Remodeling Inc</h4>
+        <p>Construcción, remodelación, restauración y casas nuevas en el Antelope Valley y Santa Clarita.</p>
+        <address>Lancaster, CA<br>Servimos el Antelope Valley y Santa Clarita</address>
+        <p class="es-line"><span lang="es">Se habla español</span> &middot; We speak Spanish</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+16615549217">(661) 554-9217</a></li>
+          <li><a href="mailto:petroremodels@gmail.com">petroremodels@gmail.com</a></li>
+          <li><a href="contact.html">Pida un estimado gratis</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="../privacy.html">Política de privacidad (en inglés)</a></li>
+          <li><a href="../terms.html">Términos de servicio (en inglés)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="yr">2026</span> Petro Remodeling Inc. Todos los derechos reservados. &middot; Lic. CSLB #1054586</span>
+      <span><a href="../privacy.html">Política de privacidad (en inglés)</a> &middot; <a href="../terms.html">Términos de servicio (en inglés)</a></span>
+    </div>
+  </div>
+</footer>
+<script src="../main.js"></script>
+</body>
+</html>
