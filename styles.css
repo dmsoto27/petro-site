@@ -314,3 +314,34 @@ form.estimate .es-note{margin:0 0 14px}
   .brand small{letter-spacing:1px;font-size:.68rem}
 }
 a[href^="tel:"]{white-space:nowrap}
+
+/* Free estimate booking (Google Calendar) */
+.book-block{margin-top:20px;display:flex;flex-direction:column;align-items:flex-start}
+.book-btn{white-space:normal;text-align:center;line-height:1.25;letter-spacing:.06em;max-width:100%}
+.book-btn-sub{display:block;font-size:.86em;letter-spacing:.05em;font-weight:600;margin-top:3px}
+.book-note{margin:10px 0 0;font-size:.95rem;font-weight:500;color:#c9d1da;max-width:36rem;line-height:1.4}
+.hero .book-note,.page-head .book-note,.cta .book-note{color:#d4dbe2}
+.cta-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center}
+.cta .book-note{margin:16px auto 0;text-align:center}
+.cta .btn.btn-outline{background:transparent;border:2px solid #fff;color:#fff !important;box-shadow:none}
+.cta .btn.btn-outline:hover{background:rgba(255,255,255,.12)}
+@media (max-width:720px){
+  .book-btn{padding:12px 16px;font-size:1rem;letter-spacing:.05em}
+}
+
+.book-hours{white-space:nowrap}
+.hero-actions + .book-note{margin-top:10px}
+.hero-form-col .book-block{margin:0 0 16px}
+.hero-form-col .book-note{color:#d4dbe2}
+@media (max-width:720px){
+  .hero-form-col .book-block{margin:16px 0}
+}
+
+.hero-choice .book-block{align-items:center}
+.hero-choice .book-note,
+.cta .book-note{text-align:center}
+.hero-form-col .book-block{gap:8px}
+
+.hero-form-col .book-btn{width:100%}
+.hero-form-col .book-note{max-width:100%}
+
